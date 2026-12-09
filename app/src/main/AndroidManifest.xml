@@ -12,6 +12,10 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Proffy">
         <activity
+            android:name=".ui.forgot.ForgotPasswordActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
             android:name=".ui.teacherList.TeacherListActivity"
             android:exported="true">
             <intent-filter>
